@@ -1,0 +1,75 @@
+#EXTM3U
+
+############### MÉXICO – ABIERTOS ###############
+
+#EXTINF:-1 group-title="México Abiertos",Canal Once
+https://live.canalonce.mx/canalonce/smil:canalonce.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="México Abiertos",Canal 22
+https://live.canal22.org.mx/canal22/smil:canal22.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="México Abiertos",Canal Catorce
+https://live.canalcatorce.tv/c14/smil:c14.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="México Abiertos",Ingenio TV
+https://live.ingeniotv.mx/ingeniotv/smil:ingeniotv.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="México Abiertos",Capital 21
+https://23.237.104.106:1935/capital21/capital21/playlist.m3u8
+
+#EXTINF:-1 group-title="México Abiertos",TV UNAM
+https://streaming.unam.mx/hls/tvunam.m3u8
+
+############### NOTICIAS ###############
+
+#EXTINF:-1 group-title="Noticias",DW Español
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/master.m3u8
+
+#EXTINF:-1 group-title="Noticias",France 24 Español
+https://static.france24.com/live/F24_ES_HI_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="Noticias",RT Español
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",TeleSUR
+https://live2.telesur.ultrabase.net/telesur/hls/telesur.m3u8
+
+############### DEPORTES (ABIERTOS / FAST) ###############
+
+#EXTINF:-1 group-title="Deportes",Pluto TV Deportes
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f99a772c54853000797f5a0/master.m3u8
+
+#EXTINF:-1 group-title="Deportes",Pluto TV Lucha Libre
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f9b2c44b10d6f0007a51a0d/master.m3u8
+
+############### INFANTILES ###############
+
+#EXTINF:-1 group-title="Infantiles",Pluto TV Kids
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f99a772c54853000797f5a0/master.m3u8
+
+#EXTINF:-1 group-title="Infantiles",ViX Kids
+https://linear-411.frequency.stream/dist/vix/411/hls/master/playlist.m3u8
+
+############### MÚSICA ###############
+
+#EXTINF:-1 group-title="Música",Pluto TV Música
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f9b1b6c4b8a2f0007f3f8b9/master.m3u8
+
+#EXTINF:-1 group-title="Música",MTV Biggest Pop (FAST)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ca672f515a62078d2ec0a17/master.m3u8
+
+############### DOCUMENTALES ###############
+
+#EXTINF:-1 group-title="Documentales",Pluto TV Documentales
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f9b1b1f5a3c1f0007b6a54b/master.m3u8
+
+#EXTINF:-1 group-title="Documentales",Pluto TV Naturaleza
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f9b1b4c2c7c8f0007a7b1c2/master.m3u8
+
+############### LATINOAMÉRICA ###############
+
+#EXTINF:-1 group-title="Latinoamérica",TV Pública Argentina
+https://edge-live03-hr.cvattv.com.ar/live/c3eds/TV_Publica/SA_Live_dash_enc/TV_Publica.m3u8
+
+#EXTINF:-1 group-title="Latinoamérica",Canal Institucional Colombia
+https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
